@@ -5,7 +5,7 @@
      - [如何手工测试](https://github.com/RVCK-Project/rvck-olk/wiki/%E5%A6%82%E4%BD%95%E6%89%8B%E5%B7%A5%E6%B5%8B%E8%AF%95)
   - 第二部分: 开发工作流
      - [首先提交一个 ISSUE](https://github.com/RVCK-Project/rvck-olk/wiki/%E9%A6%96%E5%85%88%E6%8F%90%E4%BA%A4%E4%B8%80%E4%B8%AA-ISSUE)
-     - [制作你的补丁](https://github.com/RVCK-Project/rvck-olk/wiki/%E5%88%B6%E4%BD%9C%E4%BD%A0%E7%9A%84%E8%A1%A5%E4%B8%81)
+     - [制作补丁](https://github.com/RVCK-Project/rvck-olk/wiki/%E5%88%B6%E4%BD%9C%E4%BD%A0%E7%9A%84%E8%A1%A5%E4%B8%81)
      - [多个补丁的二分法重构](https://github.com/RVCK-Project/rvck-olk/wiki/%E5%A4%9A%E4%B8%AA%E8%A1%A5%E4%B8%81%E7%9A%84%E4%BA%8C%E5%88%86%E6%B3%95%E9%87%8D%E6%9E%84)
      - [补丁描述信息](https://github.com/RVCK-Project/rvck-olk/wiki/%E8%A1%A5%E4%B8%81%E6%8F%8F%E8%BF%B0%E4%BF%A1%E6%81%AF)
      - [提交 PR](https://github.com/RVCK-Project/rvck-olk/wiki/%E6%8F%90%E4%BA%A4-PR)
